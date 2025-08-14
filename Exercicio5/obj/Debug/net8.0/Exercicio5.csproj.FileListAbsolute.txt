@@ -1,0 +1,14 @@
+C:\RocketSeatBasic\Exercicio5\bin\Debug\net8.0\Exercicio5.exe
+C:\RocketSeatBasic\Exercicio5\bin\Debug\net8.0\Exercicio5.deps.json
+C:\RocketSeatBasic\Exercicio5\bin\Debug\net8.0\Exercicio5.runtimeconfig.json
+C:\RocketSeatBasic\Exercicio5\bin\Debug\net8.0\Exercicio5.dll
+C:\RocketSeatBasic\Exercicio5\bin\Debug\net8.0\Exercicio5.pdb
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.GeneratedMSBuildEditorConfig.editorconfig
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.AssemblyInfoInputs.cache
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.AssemblyInfo.cs
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.csproj.CoreCompileInputs.cache
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.dll
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\refint\Exercicio5.dll
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.pdb
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\Exercicio5.genruntimeconfig.cache
+C:\RocketSeatBasic\Exercicio5\obj\Debug\net8.0\ref\Exercicio5.dll
